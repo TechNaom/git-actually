@@ -8,7 +8,7 @@ branch, commit, open real pull requests, watch real CI runs, and deploy
 through a real GitHub Pages staging → production gate — and a checker
 workflow tells you, mission by mission, whether you actually did it.
 
-📖 **New here? Read [`GUIDE.md`](GUIDE.md) first** — the full walkthrough:
+<img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/book-open-text.svg" width="16" height="16" align="center" alt=""> **New here? Read [`GUIDE.md`](GUIDE.md) first** — the full walkthrough:
 what you'll actually gain, the loop you'll repeat for each mission, and
 troubleshooting for the most common snags.
 
